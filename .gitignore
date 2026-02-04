@@ -1,0 +1,29 @@
+# Backend
+Backend/node_modules/
+Backend/.env
+Backend/.env.local
+Backend/dist/
+Backend/build/
+Backend/.DS_Store
+Backend/logs/
+
+# Frontend - GameMaker
+Frontend/GameMaker/*.backup
+Frontend/GameMaker/cache/
+Frontend/GameMaker/.cache/
+Frontend/GameMaker/*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+.env.example
