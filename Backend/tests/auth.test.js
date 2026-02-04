@@ -1,3 +1,5 @@
+process.env.NODE_ENV = 'test';
+
 const request = require('supertest');
 const { app, server } = require('../src/server/app');
 const db = require('../src/config/database');
@@ -5,7 +7,29 @@ const db = require('../src/config/database');
 // Mock database for testing
 jest.mock('../src/config/database');
 
+// Cleanup after tests
+afterAll((done) => {
+  server.close(done);
+});
+
 describe('Authentication Routes', () => {
+  
+  // Use fake timers to prevent setInterval from running in tests
+  beforeAll(() => {
+    jest.useFakeTimers();
+  });
+
+  // Clear all intervals and timeouts before each test
+  beforeEach(() => {
+    jest.clearAllTimers();
+  });
+
+  // Restore real timers after all tests
+  afterAll((done) => {
+    jest.useRealTimers();
+    jest.clearAllTimers();
+    server.close(done);
+  });
   
   describe('POST /api/v1/auth/register', () => {
     

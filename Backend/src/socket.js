@@ -162,10 +162,12 @@ module.exports = (io) => {
     });
   });
 
-  // Periodic health check (every 30 seconds)
-  setInterval(() => {
-    const activeGameCount = Object.keys(activeGames).length;
-    const totalPlayers = Object.keys(playerSockets).length;
-    console.log(`[Health Check] Active games: ${activeGameCount}, Connected players: ${totalPlayers}`);
-  }, 30000);
+  // Periodic health check (every 30 seconds) - skip during testing
+  if (process.env.NODE_ENV !== 'test') {
+    setInterval(() => {
+      const activeGameCount = Object.keys(activeGames).length;
+      const totalPlayers = Object.keys(playerSockets).length;
+      console.log(`[Health Check] Active games: ${activeGameCount}, Connected players: ${totalPlayers}`);
+    }, 30000);
+  }
 };

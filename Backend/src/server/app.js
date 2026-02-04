@@ -69,13 +69,16 @@ app.use((req, res) => {
 // Start server
 const PORT = process.env.PORT || 3000;
 server.listen(PORT, () => {
-  console.log(`
+  // Only log server startup in non-test environments
+  if (process.env.NODE_ENV !== 'test') {
+    console.log(`
 ╔════════════════════════════════════════╗
 ║     Loud2Race Backend Server           ║
 ║     Running on port ${PORT}               ║
 ║     Environment: ${process.env.NODE_ENV}       ║
 ╚════════════════════════════════════════╝
-  `);
+    `);
+  }
 });
 
 module.exports = { app, server, io };

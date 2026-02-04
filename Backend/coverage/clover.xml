@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1770183072605" clover="3.2.0">
-  <project timestamp="1770183072605" name="All files">
-    <metrics statements="331" coveredstatements="145" conditionals="127" coveredconditionals="44" methods="46" coveredmethods="7" elements="504" coveredelements="196" complexity="0" loc="331" ncloc="331" packages="6" files="10" classes="10"/>
+<coverage generated="1770190599011" clover="3.2.0">
+  <project timestamp="1770190599011" name="All files">
+    <metrics statements="333" coveredstatements="145" conditionals="131" coveredconditionals="46" methods="46" coveredmethods="7" elements="510" coveredelements="198" complexity="0" loc="333" ncloc="333" packages="6" files="10" classes="10"/>
     <package name="src">
-      <metrics statements="50" coveredstatements="5" conditionals="10" coveredconditionals="0" methods="12" coveredmethods="1"/>
+      <metrics statements="51" coveredstatements="5" conditionals="12" coveredconditionals="1" methods="12" coveredmethods="1"/>
       <file name="socket.js" path="/Users/ivan.ngan/Desktop/Project/futuretechs/company/Loud2Race/Backend/src/socket.js">
-        <metrics statements="50" coveredstatements="5" conditionals="10" coveredconditionals="0" methods="12" coveredmethods="1"/>
+        <metrics statements="51" coveredstatements="5" conditionals="12" coveredconditionals="1" methods="12" coveredmethods="1"/>
         <line num="6" count="1" type="stmt"/>
         <line num="8" count="1" type="stmt"/>
         <line num="9" count="1" type="stmt"/>
@@ -52,10 +52,11 @@
         <line num="154" count="0" type="stmt"/>
         <line num="160" count="0" type="stmt"/>
         <line num="161" count="0" type="stmt"/>
-        <line num="166" count="1" type="stmt"/>
+        <line num="166" count="1" type="cond" truecount="1" falsecount="1"/>
         <line num="167" count="0" type="stmt"/>
         <line num="168" count="0" type="stmt"/>
         <line num="169" count="0" type="stmt"/>
+        <line num="170" count="0" type="stmt"/>
       </file>
     </package>
     <package name="src.config">
@@ -341,9 +342,9 @@
       </file>
     </package>
     <package name="src.server">
-      <metrics statements="35" coveredstatements="31" conditionals="10" coveredconditionals="2" methods="5" coveredmethods="2"/>
+      <metrics statements="36" coveredstatements="31" conditionals="12" coveredconditionals="3" methods="5" coveredmethods="2"/>
       <file name="app.js" path="/Users/ivan.ngan/Desktop/Project/futuretechs/company/Loud2Race/Backend/src/server/app.js">
-        <metrics statements="35" coveredstatements="31" conditionals="10" coveredconditionals="2" methods="5" coveredmethods="2"/>
+        <metrics statements="36" coveredstatements="31" conditionals="12" coveredconditionals="3" methods="5" coveredmethods="2"/>
         <line num="1" count="1" type="stmt"/>
         <line num="2" count="1" type="stmt"/>
         <line num="3" count="1" type="stmt"/>
@@ -377,8 +378,9 @@
         <line num="60" count="0" type="stmt"/>
         <line num="70" count="1" type="cond" truecount="1" falsecount="1"/>
         <line num="71" count="1" type="stmt"/>
-        <line num="72" count="1" type="stmt"/>
-        <line num="81" count="1" type="stmt"/>
+        <line num="73" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="74" count="0" type="stmt"/>
+        <line num="84" count="1" type="stmt"/>
       </file>
     </package>
   </project>
